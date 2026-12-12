@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT17V9wmdETgNqVTObW6uIeb5KVcHApnvTSagXk5QejBw&s=10");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.Container {
+    width: 390px;
+    max-width: calc(100% - 35px);
+    padding: 45px 35px;
+
+    background: rgba(0, 0, 0, 0.48);
+
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 45px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+}
+
+.login-card h1 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.login-card form > div {
+    margin-bottom: 20px;
+}
+
+.login-card input {
+    width: 100%;
+    height: 42px;
+    padding: 8px 2px;
+
+    background: transparent;
+    color: white;
+
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.65);
+
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+
+    transition: 0.3s ease;
+}
+
+.login-card input::placeholder {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.login-card input:focus {
+    border-bottom: 1px solid white;
+}
+
+.login-card button {
+    width: 100%;
+    height: 43px;
+
+    background: rgba(20, 24, 32, 0.55);
+
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(1px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);    
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 45px;
+
+    font-size: 15px;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.login-card button:hover {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+    border-color: rgba(255, 255, 255, 0.4);    
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+#info {
+    margin-top: 22px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 12px;
+}
+
+#info a {
+    color: white;
+    margin-left: 4px;
+    text-decoration: none;
+}
+
+#info a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .Container {
+        padding: 35px 25px;
+    }
+}
+
+
+.input-icon {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.65);
+    transition: 0.3s ease;
+}
+
+.input-icon i {
+    color: rgba(255,255,255,0.7);
+    font-size: 16px;
+    width: 20px;
+}
+
+.input-icon input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+}
+
+.input-icon:focus-within {
+    border-bottom-color: #e8b84d;
+}
+
+.input-icon:focus-within i {
+    color: #e8b84d;
+}   
