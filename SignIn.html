@@ -13,19 +13,36 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
     <div class="Container login-card">
 
-        <h1>Sign In</h1>
+        <h1>Welcome Back </h1>
         <form onsubmit="signup(event)">
 
         <div class="input-icon">
-            <i class="fa-brands fa-google"></i>
-            <input type="email" id="email"  placeholder="Enter your Email" required>
-        </div>  
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="email" placeholder="Enter your Email" required >
+            </div>
 
-        <div class="input-icon">
-            <i class="fa-solid fa-lock"></i>
-            <input type="password" id="password" placeholder="Enter your password" required>
-        </div>
-            <button type="submit">Sign In</button>
+            <div class="input-icon">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="password" placeholder="Enter your Password" required >
+            </div>
+
+            <button id="sign" class="signup-btn" type="submit">
+                Sign In
+            </button>
+
+            <h6 class="divider-text">
+                <span>or Sign Up with</span>
+            </h6>
+
+            <div class="google-container">
+
+                <button type="button" class="google-btn" onclick="googleLogin()">
+                <i class="fa-brands fa-google"></i>
+                <span>Google</span>
+                </button>
+
+            </div>
+
             <h6 id="info">Don't have an account?<a href="SignUp.html">Sign Up</a></h6>
         </form>
     </div>

@@ -10,10 +10,15 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 20px;
+
     font-family: 'Segoe UI', Arial, sans-serif;
 
     background-image:
-        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.35)
+        ),
         url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT17V9wmdETgNqVTObW6uIeb5KVcHApnvTSagXk5QejBw&s=10");
 
     background-size: cover;
@@ -24,8 +29,8 @@ body {
 
 .Container {
     width: 390px;
-    max-width: calc(100% - 35px);
-    padding: 45px 35px;
+    max-width: 100%;
+    padding: 40px 35px 32px;
 
     background: rgba(0, 0, 0, 0.48);
 
@@ -33,7 +38,7 @@ body {
     -webkit-backdrop-filter: blur(3px);
 
     border: 1px solid rgba(255, 255, 255, 0.22);
-    border-radius: 45px;
+    border-radius: 40px;
 
     box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
 }
@@ -41,114 +46,48 @@ body {
 .login-card h1 {
     color: #ffffff;
     text-align: center;
-    font-size: 28px;
+    font-size: 27px;
     font-weight: 600;
-    margin-bottom: 30px;
+    margin-bottom: 32px;
 }
 
-.login-card form > div {
-    margin-bottom: 20px;
+.input-icon {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 24px;
+    padding: 0 5px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+    transition: 0.3s ease;
+}
+
+.input-icon i {
+    width: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    transition: 0.3s ease;
 }
 
 .login-card input {
+    flex: 1;
     width: 100%;
-    height: 42px;
+    height: 44px;
     padding: 8px 2px;
 
     background: transparent;
     color: white;
 
     border: none;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.65);
-
     outline: none;
-    font-size: 14px;
-    font-family: inherit;
 
-    transition: 0.3s ease;
+    font-family: inherit;
+    font-size: 14px;
 }
 
 .login-card input::placeholder {
     color: rgba(255, 255, 255, 0.65);
-}
-
-.login-card input:focus {
-    border-bottom: 1px solid white;
-}
-
-.login-card button {
-    width: 100%;
-    height: 43px;
-
-    background: rgba(20, 24, 32, 0.55);
-
-    backdrop-filter: blur(1px);
-    -webkit-backdrop-filter: blur(1px);
-
-    border: 1px solid rgba(255, 255, 255, 0.2);    
-    color: white;
-
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 45px;
-
-    font-size: 15px;
-    cursor: pointer;
-
-    transition: 0.3s ease;
-}
-
-.login-card button:hover {
-    background: rgba(0, 0, 0, 0.8);
-    backdrop-filter: blur(5px);
-    border-color: rgba(255, 255, 255, 0.4);    
-    border-color: rgba(255, 255, 255, 0.4);
-}
-
-#info {
-    margin-top: 22px;
-    text-align: center;
-    color: rgba(255, 255, 255, 0.8);
-    font-size: 12px;
-}
-
-#info a {
-    color: white;
-    margin-left: 4px;
-    text-decoration: none;
-}
-
-#info a:hover {
-    text-decoration: underline;
-}
-
-@media (max-width: 480px) {
-    .Container {
-        padding: 35px 25px;
-    }
-}
-
-
-.input-icon {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 20px;
-    border-bottom: 1px solid rgba(255,255,255,0.65);
-    transition: 0.3s ease;
-}
-
-.input-icon i {
-    color: rgba(255,255,255,0.7);
-    font-size: 16px;
-    width: 20px;
-}
-
-.input-icon input {
-    flex: 1;
-    border: none;
-    outline: none;
-    background: transparent;
-    color: white;
 }
 
 .input-icon:focus-within {
@@ -157,4 +96,144 @@ body {
 
 .input-icon:focus-within i {
     color: #e8b84d;
-}   
+}
+
+.signup-btn {
+    width: 100%;
+    height: 45px;
+    margin-top: 5px;
+
+    background: rgba(20, 24, 32, 0.55);
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 45px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.signup-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+.signup-btn:active {
+    transform: scale(0.98);
+}
+
+.divider-text {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin: 25px 0 20px;
+
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 12px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.divider-text::before,
+.divider-text::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.35);
+}
+
+.divider-text span {
+    white-space: nowrap;
+}
+
+.google-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.google-btn {
+    width: 75%;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    background: rgba(20, 24, 32, 0.55);
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 45px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.google-btn i {
+    font-size: 15px;
+}
+
+.google-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+.google-btn:active {
+    transform: scale(0.98);
+}
+
+#info {
+    margin-top: 26px;
+
+    text-align: center;
+    color: rgba(255, 255, 255, 0.8);
+
+    font-size: 12px;
+    font-weight: 400;
+}
+
+#info a {
+    color: rgba(255, 255, 255, 0.8);
+    margin-left: 4px;
+
+    text-decoration: none;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+#info a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+
+    .Container {
+        padding: 35px 25px 28px;
+        border-radius: 32px;
+    }
+
+    .login-card h1 {
+        font-size: 25px;
+        margin-bottom: 28px;
+    }
+
+    .google-btn {
+        width: 80%;
+    }
+}

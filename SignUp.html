@@ -1,41 +1,64 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign Up</title>
+
+    <title>Create Account</title>
+
     <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> 
-    <link rel="stylesheet" href="SignUp-In.css ">
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="SignUp-In.css">
 </head>
+
 <body>
 
     <div class="Container login-card">
 
-        <h1>Sign Up</h1>
+        <h1>Create an Account</h1>
+
         <form onsubmit="signup(event)">
-            
-        <div class="input-icon">
-            <i class="fa-solid fa-user"></i>
-            <input type="name" id="username"  placeholder="Enter your Username" required>
-        </div>    
 
-        <div class="input-icon">
-            <i class="fa-brands fa-google"></i>
-            <input type="email" id="email"  placeholder="Enter your Email" required>
-        </div>  
+            <div class="input-icon">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="email" placeholder="Enter your Email" required >
+            </div>
 
-        <div class="input-icon">
-            <i class="fa-solid fa-lock"></i>
-            <input type="password" id="password" placeholder="Enter your password" required>
-        </div>
+            <div class="input-icon">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="password" placeholder="Enter your Password" required >
+            </div>
 
-            <button type="submit">Sign Up</button>
-            <h6 id="info">Already have an account?<a href="SignIn.html">Sign In</a></h6>
+            <button id="sign" class="signup-btn" type="submit">
+                Sign Up
+            </button>
+
+            <h6 class="divider-text">
+                <span>or Sign Up with</span>
+            </h6>
+
+            <div class="google-container">
+
+                <button type="button" class="google-btn" onclick="googleLogin()">
+                <i class="fa-brands fa-google"></i>
+                <span>Google</span>
+                </button>
+
+            </div>
+
+            <h6 id="info">
+                Already have an account?
+                <a href="SignIn.html">Sign In</a>
+            </h6>
+
         </form>
+
     </div>
-<script src="Register.js" type="module"></script>
+
+    <script src="Register.js" type="module"></script>
 
 </body>
 </html>
