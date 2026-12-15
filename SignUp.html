@@ -24,12 +24,12 @@
 
             <div class="input-icon">
                 <i class="fa-solid fa-envelope"></i>
-                <input type="email" id="email" placeholder="Enter your Email" required >
+                <input type="email" id="email" placeholder="Enter your Email" autofocus required >
             </div>
 
             <div class="input-icon">
                 <i class="fa-solid fa-lock"></i>
-                <input type="password" id="password" placeholder="Enter your Password" required >
+                    <input type="password" id="password" placeholder="Enter your Password" minlength="8" pattern="[a-z0-9_\-]+" title="Use only a-z, 0-9" required>            
             </div>
 
             <button id="sign" class="signup-btn" type="submit">
